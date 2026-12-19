@@ -1,3 +1,5 @@
+> ⚠️ **Avertissement** : projet non officiel, indépendant et non affilié à France Student. Il est fourni tel quel, sans garantie, à utiliser à vos propres risques et dans le respect des conditions d'utilisation des services concernés.
+
 # AF-WORK
 
 Client Windows non officiel pour l'IA France Student, avec deux modes :
