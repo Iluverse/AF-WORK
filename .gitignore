@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+publish/
+publish-light/
+captures/
+.vs/
+*.user
+*.suo

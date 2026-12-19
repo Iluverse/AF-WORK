@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AF-WORK</AssemblyName>
+    <RootNamespace>AFWork</RootNamespace>
+    <Product>AF-WORK</Product>
+    <Description>Client Work et Code pour France Student</Description>
+    <Version>0.4.1</Version>
+    <SatelliteResourceLanguages>fr</SatelliteResourceLanguages>
+    <ApplicationIcon>Assets\af-work.ico</ApplicationIcon>
+    <IncludeTestModes Condition="'$(IncludeTestModes)' == ''">true</IncludeTestModes>
+    <DefineConstants Condition="'$(IncludeTestModes)' == 'true'">$(DefineConstants);TESTMODES</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IncludeTestModes)' != 'true'">
+    <Compile Remove="SelfTest.cs" />
+    <Compile Remove="MainWindow.Demo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\af-work.ico" />
+    <Resource Include="Assets\af-work-256.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+
+</Project>
+
